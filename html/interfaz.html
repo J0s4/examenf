@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | PokéStore</title>
+  <link rel="stylesheet" href="/css/index.css">
+</head>
+<body>
+
+<script>
+if (localStorage.getItem("logueado") !== "true") {
+  alert("Debes iniciar sesión primero.");
+  window.location.href = "login.html";
+}
+</script>
+
+<nav>
+  <div class="navbar-brand">PokéStore</div>
+  <div class="navbar-menu">
+    <a class="nav-link active" href="/html/interfaz.html">Inicio</a>
+    <a class="nav-link" href="/html/productos.html">Productos</a>
+    <a class="nav-link" href="/html/contacto.html">Contactos</a>
+    <button onclick="" class="btn-dark">Cerrar sesión</button></a>
+  </div>
+</nav>
+
+<header>
+  <h1>¡Bienvenido a PokéStore!</h1>
+  <p>Tu tienda en línea de cartas Pokémon</p>
+</header>
+
+<section class="container text-center mt-4">
+  <h2>Productos Destacados</h2>
+  <div class="row mt-3">
+    <div class="col-md-4">
+      <img src="/media/pikachu.jpg" class="img-fluid rounded">
+      <h4>Pikachu EX</h4>
+    </div>
+    <div class="col-md-4">
+      <img src="/media/booster.jpg" class="img-fluid rounded">
+      <h4>Pack Booster</h4>
+    </div>
+    <div class="col-md-4">
+      <img src="/media/charizard.jpg" class="img-fluid rounded">
+      <h4>Charizard Ultra</h4>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 PokéStore
+</footer>
+
+<script>
+function cerrarSesion() {
+  localStorage.setItem("logueado", "false");
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéStore | Productos</title>
+
+  <link rel="stylesheet" href="/css/productos.css">
+</head>
+<body>
+
+<script>
+if (localStorage.getItem("logueado") !== "true") {
+  alert("Debes iniciar sesión primero.");
+  window.location.href = "login.html";
+}
+</script>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <a class="navbar-brand" href="/html/interfaz.html">PokéStore</a>
+  <div class="navbar-nav">
+    <a class="nav-link" href="/html/interfaz.html">Inicio</a>
+    <a class="nav-link active" href="/html/productos.html">Productos</a>
+    <a class="nav-link" href="/html/contacto.html">Contactos</a>
+    <button onclick="cerrarSesion()" class="btn btn-dark">Cerrar sesión</button>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header>
+  <h1>Productos Pokémon</h1>
+  <p>Selecciona el tipo de Pokémon para ver las cartas disponibles</p>
+</header>
+
+<!-- MAIN -->
+<main>
+  <div class="selector">
+    <label for="tipoPokemon"><strong>Tipo de Pokémon:</strong></label>
+    <select id="tipoPokemon">
+      <option value="">-- Selecciona un tipo --</option>
+      <option value="todos">🌈 Todos los Pokémon</option>
+      <option value="fuego">🔥 Fuego</option>
+      <option value="agua">💧 Agua</option>
+      <option value="planta">🌿 Planta</option>
+      <option value="electrico">⚡ Eléctrico</option>
+      <option value="psiquico">🔮 Psíquico</option>
+    </select>
+  </div>
+
+  <div id="listaProductos" class="productos-container"></div>
+</main>
+
+<!-- FOOTER -->
+<footer>
+  © 2025 PokéStore
+</footer>
+
+<!-- JS -->
+<script src="../js/productos.js"></script>
+<script>
+function cerrarSesion() {
+  localStorage.setItem("logueado", "false");
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

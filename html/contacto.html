@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PokéStore | Contactos</title>
+
+  <link rel="stylesheet" href="/css/cotacto.css">
+</head>
+<body>
+
+<script>
+if (localStorage.getItem("logueado") !== "true") {
+  alert("Debes iniciar sesión primero.");
+  window.location.href = "login.html";
+}
+</script>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-danger">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/html/interfaz.html">PokéStore</a>
+    <div class="navbar-nav">
+      <a class="nav-link" href="/html/interfaz.html">Inicio</a>
+      <a class="nav-link" href="productos.html">Productos</a>
+      <a class="nav-link active" href="contacto.html">Contactos</a>
+      <button onclick="cerrarSesion()" class="btn btn-dark ms-3">Cerrar sesión</button>
+    </div>
+  </div>
+</nav>
+
+<header class="text-center p-3 bg-warning">
+  <h1>Contacto PokéStore</h1>
+  <p>¡Comunícate con nosotros para consultas o pedidos!</p>
+</header>
+
+<main class="container mt-4">
+  <section class="text-center">
+    <h4>Teléfono: 8888-1234</h4>
+    <h4>Correo: soporte@pokestore.com</h4>
+    <h4>Dirección: Centro Pokémon, Ciudad Azafrán</h4>
+  </section>
+
+  <hr>
+
+  <section class="mt-4">
+    <h3>Clientes Registrados</h3>
+    <table class="table table-striped table-bordered mt-3" id="tablaClientes">
+      <thead class="table-danger">
+        <tr>
+          <th>Nombre</th>
+          <th>Cédula</th>
+          <th>Celular</th>
+          <th>Correo</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <div class="text-center mt-4">
+    <button id="btnProductos" class="btn btn-primary me-3">Ir a Productos</button>
+    <button id="btnGoogle" class="btn btn-secondary">Ir a Google</button>
+  </div>
+</main>
+
+<footer class="bg-dark text-white text-center p-3 mt-5">
+  © 2025 PokéStore
+</footer>
+
+<script src="js/contacto.js"></script>
+<script>
+function cerrarSesion() {
+  localStorage.setItem("logueado", "false");
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

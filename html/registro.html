@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro | PokéStore</title>
+  <link rel="stylesheet" href="/css/registro.css">
+</head>
+<body>
+
+<header class="bg-warning text-center p-3">
+  <h1>Registro de Entrenador Pokémon</h1>
+</header>
+
+<main class="container mt-4">
+  <form id="formRegistro" class="p-4 border rounded bg-light mx-auto" style="max-width:400px;">
+    <input type="text" id="usuario" class="form-control mb-3" placeholder="Nombre de usuario" autocomplete="username" required>
+    <input type="password" id="password" class="form-control mb-3" placeholder="Contraseña" autocomplete="new-password" required>
+    <button type="submit" class="btn btn-primary w-100 mb-2">Registrar</button>
+    <button type="reset" class="btn btn-secondary w-100">Limpiar</button>
+  </form>
+</main>
+
+<script>
+document.getElementById("formRegistro").addEventListener("submit", (e)=>{
+  e.preventDefault();
+  const entrenador = {
+    usuario: usuario.value.trim(),
+    password: password.value.trim()
+  };
+  localStorage.setItem("entrenador", JSON.stringify(entrenador));
+  alert("¡Registro exitoso! Ahora puedes iniciar sesión.");
+window.location.href = "../index.html";
+
+});
+</script>
+
+</body>
+</html>

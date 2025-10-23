@@ -1,0 +1,168 @@
+/* ======= RESET ======= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ======= BODY ======= */
+body {
+  background: linear-gradient(135deg, #74b9ff, #0984e3);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #2c3e50;
+}
+
+/* ======= NAVBAR ======= */
+nav {
+  display: flex;
+  justify-content: space-between; /* PokéStore a la izq, menú a la der */
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav-link {
+  color: #fff;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #ffeb3b;
+  transform: scale(1.05);
+}
+
+.btn-dark {
+  background: #0a6ff1;
+  color: white;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-dark:hover {
+  background: #084fc4;
+  transform: scale(1.05);
+}
+
+/* ======= HEADER ======= */
+header {
+  text-align: center;
+  color: white;
+  padding: 4rem 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 0 0 25px 25px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+
+header h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+}
+
+header p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ======= PRODUCTOS DESTACADOS ======= */
+section {
+  flex: 1;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+section h2 {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 2rem;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.3);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.col-md-4 {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(6px);
+  border-radius: 15px;
+  padding: 1rem;
+  width: 280px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.col-md-4:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+.col-md-4 img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.col-md-4 h4 {
+  background: rgba(0, 0, 0, 0.4);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* ======= FOOTER ======= */
+footer {
+  text-align: center;
+  padding: 15px 0;
+  color: white;
+  background: rgba(0, 0, 0, 0.35);
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  margin-top: auto;
+}
+
+/* ======= RESPONSIVE ======= */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: center;
+  }
+}
